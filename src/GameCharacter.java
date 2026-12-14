@@ -26,6 +26,6 @@ public class GameCharacter {
 
     @Override
     public String toString() {
-        return (name + "(Lvl: " + level + ") - " + getRole());
+        return (name + " (Lv " + level + ") - " + getRole());
     }
 }

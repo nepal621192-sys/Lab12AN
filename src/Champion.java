@@ -27,6 +27,6 @@ public class Champion extends Hero {
 
     @Override
     public String toString() {
-        return super.toString() + "\nSpecial: " + specialMove;
+        return super.toString() + "\n\tSpecial: " + specialMove;
     }
 }

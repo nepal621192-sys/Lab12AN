@@ -17,6 +17,6 @@ public class Merchant extends GameCharacter {
 
     @Override
     public String toString() {
-        return super.toString() + "\nSells: " + item;
+        return super.toString() + "\n\tSells: " + item;
     }
 }
